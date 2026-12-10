@@ -1,0 +1,15 @@
+
+
+
+services:
+  backend-1:
+    build: ../app
+    ports:
+      - "8082:8080"
+    depends_on:
+      - backend-2
+
+  backend-2:
+    build: ../app
+    ports:
+      - "8083:8080"
